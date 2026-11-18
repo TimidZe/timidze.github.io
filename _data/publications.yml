@@ -13,3 +13,7 @@
       # links:
       #   - name: "PDF"
       #     url: "https://..."
+    - title: "AnySyn: Making Unimodal Generators Any-to-Any Multimodal from Partially Observed Modalities"
+      authors: "Guangyuan Li<sup>†</sup>, <b>Hongze Song</b><sup>†</sup>, Shengbo Gao, Tianming Du, Shuai Ke, Yifan Li, Wei Zhao, Zhiming Cui, and Jiancheng Yang"
+      venue: "Under review"
+      note: "† Co-first authors"

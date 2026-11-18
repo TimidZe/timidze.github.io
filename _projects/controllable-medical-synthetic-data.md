@@ -6,14 +6,14 @@ additional_image: /images/projects/AnySyn-overview.png
 additional_image_alt: "AnySyn overview showing joint generation, any-subset completion, and cross-dataset synthesis."
 ---
 
-#### Formulation
+#### Problem
 
-Independent modality-specific generators do not explicitly capture cross-modal dependencies, while training separate conditional models for different observed and missing modality combinations becomes increasingly costly as the number of modalities grows. AnySyn addresses these limitations by unifying multimodal image generation and missing-modality completion through joint generative modeling. A single model generates coherent multimodal samples from noise or completes missing modalities from arbitrary observed subsets within a predefined modality set. Training accommodates both complete and partially observed samples, allowing datasets with overlapping modality coverage to contribute without requiring complete samples spanning the full modality union.
+Clinical MRI is rarely complete, as protocols vary across sites and datasets cover different sequences. Existing generators synthesize one sequence at a time or need complete scans for training, so they cannot learn a joint model from such partially observed data.
 
 #### Method
 
-Designed a shared generative backbone augmented with lightweight cross-modal adapters. Modality folding lets the backbone process different modalities through the same input interface, while adapters exchange local and global features across modalities. Availability-aware attention and masked supervision restrict learning to observed data, without requiring missing targets to be imputed beforehand. The framework supports both training from scratch and parameter-efficient adaptation of pretrained models, including MAISI with its backbone frozen and only the adapters trained. During sampling, target modalities are updated jointly, while available observations guide completion without retraining for different input combinations.
+AnySyn learns one joint model of all modalities from partially observed scans, each supervising the projection onto its observed modalities. The same model then serves generation, completion and every case in between. Lightweight modality attention layers turn an existing unimodal generator into a multimodal one whose sequences share the same anatomy.
 
-#### Applications
+#### Results
 
-Targeted complementary applications in medical imaging: generating multimodal 3D MRI, completing unacquired sequences from partial examinations, and jointly synthesizing MRI volumes and tumor masks for downstream segmentation. Joint training on MR-RATE and BraTS enables completion of modalities absent from one dataset but observed in another, using each subject’s available scans as conditions. Additional experiments on indoor scenes and multiview digits examine the framework beyond medical imaging. These applications address data scarcity and heterogeneous modality availability through a unified approach to multimodal generation and completion.
+On 3D brain MRI from MR-RATE and BraTS, AnySyn lowers FID by 38 to 51% relative to the strongest baseline. In a blinded study, clinicians judged its synthesized volumes real 57.5% of the time, versus 32.5% for a joint baseline. A tumor segmentation model trained only on its synthetic data reaches a Dice of 0.82, close to 0.87 with real data. Most notably, AnySyn synthesizes the modality each dataset lacks. The approach also carries over to natural images.
