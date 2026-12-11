@@ -18,7 +18,7 @@ author:
   # One entry per affiliation. `icon` is the little image used as the bullet
   # (put the files in images/logos/).
   titles:
-    - text: "M.Sc. @ Shanghai Jiao Tong University (SJTU), Shanghai, China (expected March 2027)"
+    - text: "M.Sc. @ Shanghai Jiao Tong University (SJTU), Shanghai, China"
       icon: "/images/logos/sjtu.png"
     - text: "Summer Research Intern (AScI) @ Aalto University, Espoo, Finland"
       icon: "/images/logos/aalto.png"

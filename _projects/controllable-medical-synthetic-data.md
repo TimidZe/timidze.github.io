@@ -1,9 +1,13 @@
 ---
 title: "AnySyn: A diffusion-based framework for multimodality synthetic tasks"
+subtitle: "arXiv:2612.10851"
 order: 1
 image: /images/projects/Project1.png
 additional_image: /images/projects/AnySyn-overview.png
 additional_image_alt: "AnySyn overview showing joint generation, any-subset completion, and cross-dataset synthesis."
+links:
+  - name: "arXiv:2612.10851"
+    url: "https://arxiv.org/abs/2612.10851"
 ---
 
 #### Problem
