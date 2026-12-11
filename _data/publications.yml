@@ -17,7 +17,7 @@
       authors: "Guangyuan Li<sup>†</sup>, <b>Hongze Song</b><sup>†</sup>, Shengbo Gao, Tianming Du, Shuai Ke, Yifan Li, Wei Zhao, Zhiming Cui, and Jiancheng Yang"
       venue: "Under review"
       note: "† Co-first authors"
-      url: "https://arxiv.org/abs/2612.10851"
+      # url: "https://arxiv.org/abs/2612.10851"
       links:
         - name: "arXiv:2612.10851"
           url: "https://arxiv.org/abs/2612.10851"
