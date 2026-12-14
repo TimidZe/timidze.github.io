@@ -6,6 +6,8 @@ image: /images/projects/Project1.png
 additional_image: /images/projects/AnySyn-overview.png
 additional_image_alt: "AnySyn overview showing joint generation, any-subset completion, and cross-dataset synthesis."
 links:
+  - name: "Project Page"
+    url: "https://hintlab.github.io/AnySyn/"
   - name: "arXiv:2612.10851"
     url: "https://arxiv.org/abs/2612.10851"
 ---
